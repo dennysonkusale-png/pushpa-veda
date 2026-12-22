@@ -1,0 +1,9 @@
+# Real environment files carry database, auth and storage credentials.
+# Only the example is committed.
+.env
+.env.*
+!.env.example
+
+node_modules/
+.DS_Store
+*.log
